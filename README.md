@@ -34,11 +34,10 @@
 | <img src="assets/icons/shield-check.svg" width="16" height="16" alt=""> | [`SECURITY.md`](SECURITY.md) | how to report a security problem |
 | <img src="assets/icons/tags.svg" width="16" height="16" alt=""> | [`TRADEMARKS.md`](TRADEMARKS.md), [`LICENSE`](LICENSE), [`LICENSE-CONTENT`](LICENSE-CONTENT) | code is MIT; written content is CC BY-SA 4.0; his name and mark are his, outside both |
 
-**Set up by a friend ([drasticstatic](https://github.com/drasticstatic) on GitHub).** Nothing here speaks for The Entheos Project. His own site is <https://theentheosproject.com/>, and these pages lead there.
+**Set up by a friend, Christopher ([drasticstatic](https://github.com/drasticstatic) on GitHub).** Nothing here speaks for The Entheos Project. His own site is <https://theentheosproject.com/>, and these pages lead there.
 
-**The organisation page has two tops.** [`profile/README.md`](profile/README.md) opens with his mark, turning. [`profile/fallback/README.md`](profile/fallback/README.md)
-is the same page without his mark. To switch, `git mv profile/README.md profile/with-his-mark.md`, then
-`git mv profile/fallback/README.md profile/README.md`.
+**The organisation page carries two banners.** His mark, turning, opens it, and the constellation closes it: one star for each
+repository, just before the part only members see. The scripts that draw them are in [`scripts/`](scripts/).
 
 ## <img src="assets/icons/git-pull-request.svg" width="24" height="24" alt=""> Suggest a change
 

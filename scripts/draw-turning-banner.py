@@ -90,7 +90,7 @@ def turning(theme, archivo, cormorant):
     gokeys = "".join(f"@keyframes go{k}{{from{{stroke-dashoffset:{d}}}to{{stroke-dashoffset:{d - 120:.1f}}}}}" for k, (d, _, _) in enumerate(comet)) + "".join(f"@keyframes p{k}{{{lit(k)}}}" for k in range(12))
     b64 = lambda p: base64.b64encode(open(p, "rb").read()).decode()
     return f'''<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" role="img" aria-labelledby="t d">
-<title id="t">The Entheos Project, on GitHub, set up by a friend</title>
+<title id="t">The Entheos Project, on GitHub, set up by a friend, Christopher</title>
 <desc id="d">His mark, a twelve-pointed figure of gold lines round a centre, turns once and comes to rest beside his words: Keep the walls. Build the doors. Then two small lights keep walking its lines. With reduced motion, the finished picture shows at once.</desc>
 <style>
 @font-face{{font-family:"Archivo B";font-weight:100 900;src:url(data:font/woff2;base64,{b64(archivo)}) format("woff2")}}
@@ -121,7 +121,7 @@ text{{font-family:"Archivo B",Helvetica,Arial,sans-serif}} .his{{font-family:"Co
 <g class="mark" fill="none" stroke-linecap="round" transform="translate({CX - 60 * K:.3f} {CY - 60 * K:.3f}) scale({K:.5f})"><path d="{SPOKES}" stroke="{c["spoke"]}" stroke-width="1.2"/><path d="{EDGES}" stroke="{c["edge"]}" stroke-width="1.8"/></g>
 <g class="living" opacity="0" transform="translate({CX - 60 * K:.3f} {CY - 60 * K:.3f}) scale({K:.5f})"><g fill="none" stroke-linecap="round" stroke-linejoin="round">{lights}</g>{points}</g>
 <circle class="dot" cx="{CX:.0f}" cy="{CY:.0f}" r="4" fill="{c["light"]}" opacity="0"/>
-<g class="w1"><text x="470" y="122" font-size="17" font-weight="600" letter-spacing="2.4" fill="{c["kicker"]}">ON GITHUB · SET UP BY A FRIEND</text>
+<g class="w1"><text x="470" y="122" font-size="17" font-weight="600" letter-spacing="2.4" fill="{c["kicker"]}">ON GITHUB · SET UP BY A FRIEND, CHRISTOPHER</text>
 <text x="467" y="190" font-size="66" font-weight="700" letter-spacing="-1.6" fill="{c["title"]}">The Entheos Project</text></g>
 <g class="w2"><text class="his" x="469" y="252" font-size="42" fill="{c["his"]}">“Keep the walls. Build the doors.”</text>
 <text x="470" y="296" font-size="18" font-weight="500" fill="{c["foot"]}">His words, from theentheosproject.com</text></g>

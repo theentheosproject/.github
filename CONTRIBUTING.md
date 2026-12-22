@@ -6,7 +6,7 @@ This is the default contributing guide for every repository under `theentheospro
 
 ## Before you contribute
 
-This home was set up by a friend, beside the public work of David Wade Pope. Nothing here speaks for The Entheos Project. Please:
+This home was set up by a friend, Christopher (drasticstatic on GitHub), beside the public work of David Wade Pope. Nothing here speaks for The Entheos Project. Please:
 
 - Never write about him beyond his own published pages, and name the page. Never retell his faith, his recovery or his
   family. Never make or repeat a health claim: point to his page.

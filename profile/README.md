@@ -1,8 +1,7 @@
-<!-- top: the turning banner. The other top, without his mark, is in profile/fallback/README.md -->
 <p align="center">
   <a href="https://theentheosproject.com/"><picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/theentheosproject/.github/main/profile/assets/banner-dark.svg">
-    <img alt="The Entheos Project on GitHub, set up by a friend. His mark, a twelve-pointed figure of gold lines, turns once and comes to rest beside his words: Keep the walls. Build the doors. Two small lights keep walking its lines." src="https://raw.githubusercontent.com/theentheosproject/.github/main/profile/assets/banner-light.svg" width="100%">
+    <img alt="The Entheos Project on GitHub, set up by a friend, Christopher. His mark, a twelve-pointed figure of gold lines, turns once and comes to rest beside his words: Keep the walls. Build the doors. Two small lights keep walking its lines." src="https://raw.githubusercontent.com/theentheosproject/.github/main/profile/assets/banner-light.svg" width="100%">
   </picture></a>
 </p>
 <p align="center"><sub><a href="https://theentheosproject.github.io/replay/">Play it again</a> · it also plays again by itself every three minutes</sub></p>
@@ -11,7 +10,7 @@
   <a href="https://theentheosproject.com/"><img alt="His own site: theentheosproject.com" src="https://img.shields.io/badge/his_own_site-theentheosproject.com-0f6b96?style=for-the-badge"></a>
 </p>
 
-<p align="center"><b>Set up by a friend (<a href="https://github.com/drasticstatic">drasticstatic</a> on GitHub). Nothing here speaks for The Entheos Project.</b></p>
+<p align="center"><b>Set up by a friend, Christopher (<a href="https://github.com/drasticstatic">drasticstatic</a> on GitHub). Nothing here speaks for The Entheos Project.</b></p>
 
 > <img src="https://raw.githubusercontent.com/theentheosproject/.github/main/profile/assets/icons/shield-alert.svg" width="16" height="16" alt=""> **In the US, call or text 988.** If you are struggling, or with someone who is, go to his page: <https://theentheosproject.com/start>
 
@@ -33,7 +32,7 @@ hold no copy of his work. They point to it:
 
 | Repository | What it holds |
 | --- | --- |
-| [theentheosproject.github.io](https://github.com/theentheosproject/theentheosproject.github.io) | [one quiet page](https://theentheosproject.github.io/) with a door to his site, and one that lists his own pages about BGD |
+| [theentheosproject.github.io](https://github.com/theentheosproject/theentheosproject.github.io) | [one quiet page](https://theentheosproject.github.io/) with a door to his site, [questions](https://theentheosproject.github.io/questions/) that lead to his pages, and a small companion in the corner, as a concept |
 | [brand-assets](https://github.com/theentheosproject/brand-assets) | his mark as his own site serves it, with where it came from. All rights are his |
 | [reading-room-public](https://github.com/theentheosproject/reading-room-public) | the public front page of a private reading room. Nothing is listed yet |
 | [ops-standard-operating-procedures-public](https://github.com/theentheosproject/ops-standard-operating-procedures-public) | how things are done here, for the pages an owner lists |
@@ -58,9 +57,9 @@ which is why it is named here). What is said in The Entheos Project's name is sa
 ([`LICENSE-CONTENT`](https://github.com/theentheosproject/.github/blob/main/LICENSE-CONTENT)). His name, his mark and every word quoted from him are his,
 outside both ([`TRADEMARKS.md`](https://github.com/theentheosproject/.github/blob/main/TRADEMARKS.md)).
 
+<p align="center"><sub>Icons: Lucide (ISC).</sub></p>
+
 <p align="center">
   <img alt="The constellation of this home on GitHub: twelve small stars, one for each repository, each joined by a thin line to a lit doorway." src="https://raw.githubusercontent.com/theentheosproject/.github/main/profile/assets/banner-constellation.svg" width="100%">
 </p>
 <p align="center"><sub>Twelve stars, one for each repository here, each with a line to the door. <a href="https://theentheosproject.github.io/replay/">Play it again</a> · it also plays again by itself every three minutes</sub></p>
-
-<p align="center"><sub>Icons: Lucide (ISC).</sub></p>

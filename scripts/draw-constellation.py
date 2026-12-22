@@ -32,7 +32,7 @@ def constellation():
         keys += f"@keyframes t{i}{{" + "".join(f"{100 * s / 12:.2f}%{{opacity:{.5 * f((s - at) % 12):.2f}}}" for s in stops) + "}"
     keys += "@keyframes breath{0%,to{opacity:.10}50%{opacity:.42}}"
     return f'''<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260" role="img" aria-labelledby="t d">
-<title id="t">The Entheos Project, on GitHub, set up by a friend</title>
+<title id="t">The Entheos Project, on GitHub, set up by a friend, Christopher</title>
 <desc id="d">A friend's doorway beside his own site. The picture: twelve stars, one for each repository, each joined by a thin line to one lit doorway. With reduced motion, the finished picture shows at once.</desc>
 <style>
 text{{font-family:"Helvetica Neue",Helvetica,Arial,sans-serif}}
@@ -50,7 +50,7 @@ text{{font-family:"Helvetica Neue",Helvetica,Arial,sans-serif}}
 <g fill="none" stroke="{soft}" stroke-opacity=".38" stroke-width="1.2">{lines}</g><g fill="{tint}">{stars}</g>
 <g class="living">{over}<circle class="breath" cx="{x + w / 2 + 6}" cy="{y + h / 2}" r="70" fill="url(#b)" opacity=".10"/></g>
 <g class="d"><rect x="{x}" y="{y}" width="{w}" height="{h}" fill="url(#k)"/><path d="M{x} {y}L{x + 17} {y - 8}V{y + h + 9}L{x} {y + h}z" fill="{line}"/><path d="M1060 {y + h}H1180" stroke="{soft}" stroke-opacity=".5"/></g>
-<text x="56" y="88" font-size="15" font-weight="700" letter-spacing="2.6" fill="{soft}">ON GITHUB · SET UP BY A FRIEND</text>
+<text x="56" y="88" font-size="15" font-weight="700" letter-spacing="2.6" fill="{soft}">ON GITHUB · SET UP BY A FRIEND, CHRISTOPHER</text>
 <text x="54" y="143" font-size="48" font-weight="800" fill="{tint}">The Entheos Project</text>
 <text x="56" y="182" font-size="20" fill="#c2e4f5">A friend's doorway beside his own site,</text>
 <text x="56" y="209" font-size="20" fill="#c2e4f5">theentheosproject.com</text>

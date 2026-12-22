@@ -8,7 +8,7 @@
   <a href="https://theentheosproject.com/"><img alt="His own site: theentheosproject.com" src="https://img.shields.io/badge/his_own_site-theentheosproject.com-0f6b96?style=for-the-badge"></a>
 </p>
 
-<p align="center"><b>Set up by a friend (<a href="https://github.com/drasticstatic">drasticstatic</a> on GitHub). Nothing here speaks for The Entheos Project.</b></p>
+<p align="center"><b>Set up by a friend, Christopher (<a href="https://github.com/drasticstatic">drasticstatic</a> on GitHub). Nothing here speaks for The Entheos Project.</b></p>
 
 > <img src="https://raw.githubusercontent.com/theentheosproject/.github/main/profile/assets/icons/shield-alert.svg" width="16" height="16" alt=""> **In the US, call or text 988.** If you are struggling, or with someone who is, go to his page: <https://theentheosproject.com/start>
 
