@@ -9,16 +9,16 @@
 *Read this one first. It takes five minutes, and it asks you for nothing.*
 
 ![Walkthrough](https://img.shields.io/badge/Walkthrough-opening_your_gift-0f6b96?style=flat-square)
-![Changed](https://img.shields.io/badge/Changed-2026--11--23-0c4f70?style=flat-square)
+![Changed](https://img.shields.io/badge/Changed-2026--12--22-0c4f70?style=flat-square)
 ![For](https://img.shields.io/badge/For-The_Entheos_Project-64748b?style=flat-square)
 
 </div>
 
 ## <img src="profile/assets/icons/compass.svg" width="24" height="24" alt=""> TL;DR
 
-1. <img src="profile/assets/icons/gift.svg" width="16" height="16" alt=""> **A place is being kept for you on the internet, with the name theentheosproject on its door.** It lives on a site called GitHub. It is a gift: a foundation, and nothing more yet.
+1. <img src="profile/assets/icons/gift.svg" width="16" height="16" alt=""> **A place is being kept for you on the internet, with the name theentheosproject on its door.** It lives on a site called GitHub. A friend set it up, and nothing in it speaks for you.
 2. <img src="profile/assets/icons/hand-heart.svg" width="16" height="16" alt=""> **You owe nothing and you don't have to learn anything.** If this sits untouched for a year, it waits.
-3. <img src="profile/assets/icons/message-square.svg" width="16" height="16" alt=""> **The first step is a conversation, not a task.** What this place is for hasn't been decided, and it won't be decided without you.
+3. <img src="profile/assets/icons/message-square.svg" width="16" height="16" alt=""> **It begins with a conversation, not a task.** What this place is for hasn't been decided, and it won't be decided without you.
 4. <img src="profile/assets/icons/footprints.svg" width="16" height="16" alt=""> **Stepping inside takes about ten minutes, if you ever want to:** open the invitation email from GitHub, make an account with a password only you type, and join.
 5. <img src="profile/assets/icons/lock.svg" width="16" height="16" alt=""> **Your password is only yours.** Nobody who is really helping you will ever ask for it, or for a code sent to your phone. Not Christopher, not any helper.
 
@@ -44,21 +44,25 @@ You don't need to know how to program to own one, or to read what's in it.
 
 ## <img src="profile/assets/icons/gift.svg" width="24" height="24" alt=""> What you have been given
 
-A home, set up by Christopher and his helpers, with the name theentheosproject on the door. Inside are nine folders. Each one
-is a shelf kept ready, and none of them holds anything of yours yet.
+A home, set up by Christopher and his helpers, with the name theentheosproject on the door. Inside are twelve folders. Each one
+is a shelf kept ready. The only things of yours in them are links to your pages, a few short
+lines quoted from them, and your mark if you said yes to that. Say the word and any of it comes out.
 
 | | What | In plain words |
 |---|---|---|
 | <img src="profile/assets/icons/building-2.svg" width="16" height="16" alt=""> | [`theentheosproject`](https://github.com/theentheosproject), the home itself | the building, with the name on the door and an owner's seat kept for you |
 | <img src="profile/assets/icons/user-round.svg" width="16" height="16" alt=""> | 1 · [`.github`](https://github.com/theentheosproject/.github) | **Public.** The front door: the welcome page, this page, and the house rules every folder shares |
-| <img src="profile/assets/icons/globe.svg" width="16" height="16" alt=""> | 2 · [`theentheosproject.github.io`](https://github.com/theentheosproject/theentheosproject.github.io) | **Public.** The address kept for a website. What it is for is yours to say, and nothing has been decided |
-| <img src="profile/assets/icons/sparkles.svg" width="16" height="16" alt=""> | 3 · [`brand-assets`](https://github.com/theentheosproject/brand-assets) | **Public.** A shelf for a logo, pictures and colours, if you ever want them. None of yours are on it |
+| <img src="profile/assets/icons/globe.svg" width="16" height="16" alt=""> | 2 · [`theentheosproject.github.io`](https://github.com/theentheosproject/theentheosproject.github.io) | **Public.** One quiet page with a door to theentheosproject.com, and one that lists your own pages about BGD. Search engines are asked not to list it |
+| <img src="profile/assets/icons/sparkles.svg" width="16" height="16" alt=""> | 3 · [`brand-assets`](https://github.com/theentheosproject/brand-assets) | **Public.** A shelf for a logo, pictures and colours. Your own mark goes here if you say yes to it, exactly as your site serves it. All rights are yours |
 | <img src="profile/assets/icons/door-open.svg" width="16" height="16" alt=""> | 4 · [`reading-room`](https://github.com/theentheosproject/reading-room) | **Private.** The back room: everything written for you in one place. A PDF arrives beside each page once it is on GitHub |
 | <img src="profile/assets/icons/eye.svg" width="16" height="16" alt=""> | 5 · [`reading-room-public`](https://github.com/theentheosproject/reading-room-public) | **Public.** The front window: only what has been listed for visitors |
 | <img src="profile/assets/icons/scroll-text.svg" width="16" height="16" alt=""> | 6 · [`ops-standard-operating-procedures`](https://github.com/theentheosproject/ops-standard-operating-procedures) | **Private.** How each thing here is done, step by step, so nobody has to remember it |
 | <img src="profile/assets/icons/file-check.svg" width="16" height="16" alt=""> | 7 · [`ops-standard-operating-procedures-public`](https://github.com/theentheosproject/ops-standard-operating-procedures-public) | **Public.** The few of those steps that visitors may read |
 | <img src="profile/assets/icons/sprout.svg" width="16" height="16" alt=""> | 8 · [`proposals`](https://github.com/theentheosproject/proposals) | **Private.** Ideas offered, never asked. "Not now" is a complete answer, and so is silence |
 | <img src="profile/assets/icons/landmark.svg" width="16" height="16" alt=""> | 9 · [`legal`](https://github.com/theentheosproject/legal) | **Private.** A place for paperwork, if you ever want one: nothing in it yet, and nothing in it is advice |
+| <img src="profile/assets/icons/history.svg" width="16" height="16" alt=""> | 10 · [`changelog-astro`](https://github.com/theentheosproject/changelog-astro) | **Private.** Where the record of what was done here is written, in plain words |
+| <img src="profile/assets/icons/eye.svg" width="16" height="16" alt=""> | 11 · [`changelog-astro-public`](https://github.com/theentheosproject/changelog-astro-public) | **Public.** The same record, as pages anyone can read |
+| <img src="profile/assets/icons/users.svg" width="16" height="16" alt=""> | 12 · [`.github-private`](https://github.com/theentheosproject/.github-private) | **Private.** The page the members of this home see |
 | <img src="profile/assets/icons/key-round.svg" width="16" height="16" alt=""> | A second owner | a spare key, held by Christopher, so the place never depends on one person, you included |
 
 ## <img src="profile/assets/icons/map.svg" width="24" height="24" alt=""> What to expect
@@ -72,7 +76,7 @@ is a shelf kept ready, and none of them holds anything of yours yet.
 - <img src="profile/assets/icons/heart.svg" width="16" height="16" alt=""> No bill. GitHub's free plan is all this needs. If anything ever costs money, someone asks you first, and "no" is fine.
 - <img src="profile/assets/icons/shield-check.svg" width="16" height="16" alt=""> Nothing goes public just because it's written here. A page reaches the front window only after it's listed and a check has read it.
 - <img src="profile/assets/icons/lock.svg" width="16" height="16" alt=""> Nobody asks for your password, a sign-in code, or the login to anything else you own. Not Christopher, not any helper.
-- <img src="profile/assets/icons/circle-dashed.svg" width="16" height="16" alt=""> Nothing is written about you. No page here speaks for you or guesses at what you want. The shelves stay empty until you fill them.
+- <img src="profile/assets/icons/circle-dashed.svg" width="16" height="16" alt=""> Nothing is written about you beyond what your own public pages say. No page here speaks for you or guesses at what you want.
 
 And wanting anything changed is still **one message to Christopher.** You never need GitHub for that.
 
@@ -115,7 +119,7 @@ keeps this home's own copy.
 | <img src="profile/assets/icons/wrench.svg" width="16" height="16" alt=""> | Can I break it? | Reading can't break anything. A change waits for a person to accept it, and an accepted change can be taken back. |
 | <img src="profile/assets/icons/key-round.svg" width="16" height="16" alt=""> | Is it really mine? | You're an owner, so you see everything and decide who else can. The second owner is a spare key, not a landlord. |
 | <img src="profile/assets/icons/log-in.svg" width="16" height="16" alt=""> | Why isn't my login theentheosproject? | That name is the organisation's, and GitHub won't give one name to both an organisation and a person. Your login is only how you sign in. The place is still yours. |
-| <img src="profile/assets/icons/shapes.svg" width="16" height="16" alt=""> | Why is it empty? | On purpose. A place should sound like the person it is for, so nothing has been written in your name. That begins with a conversation, whenever you like. |
+| <img src="profile/assets/icons/shapes.svg" width="16" height="16" alt=""> | Why is there so little here? | On purpose. Your own site says what your work is, so these pages point there. Nothing has been written in your name. |
 | <img src="profile/assets/icons/user-round.svg" width="16" height="16" alt=""> | Do I need to learn to code? | No. Most of it is pages you read. To ask for a change, send a message to Christopher. |
 | <img src="profile/assets/icons/history.svg" width="16" height="16" alt=""> | What if I never open it? | It waits. Nothing expires because you didn't look, and nobody will mind. |
 | <img src="profile/assets/icons/users.svg" width="16" height="16" alt=""> | What if the person who set this up disappears? | That's why there are two owners. Everything is ordinary files you can download, and anyone you choose can read them. |
@@ -128,9 +132,8 @@ keeps this home's own copy.
 > is needed, and some of it may never arrive.
 
 Today this is a foundation. What gets built on it, if anything, is yours to say, and it starts with a conversation, not
-a form. Three things are here for the curious, and only for the curious:
+a form. Two things are here for the curious, and only for the curious:
 
-- <img src="profile/assets/icons/book-marked.svg" width="16" height="16" alt=""> **Two plain pages on the words of web3** sit in [the reading room](https://github.com/theentheosproject/reading-room). They say what the words mean. They explain; they don't advise.
 - <img src="profile/assets/icons/square-kanban.svg" width="16" height="16" alt=""> **A task board in Linear** exists if it is ever wanted: [linear.app/theentheosproject](https://linear.app/theentheosproject). Nothing on it waits for you.
 - <img src="profile/assets/icons/compass.svg" width="16" height="16" alt=""> **A tour of what other homes built this way hold:** [*What a home can hold*](https://github.com/drasticstatic/my-template/blob/main/walkthroughs/WHAT-A-HOME-CAN-HOLD.md).
 

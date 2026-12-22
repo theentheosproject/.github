@@ -1,13 +1,13 @@
 # Trademarks
 
-*A draft kept ready for The Entheos Project, who is free to change it. Not legal advice.*
+*Written for this home by the friend who set it up. Not legal advice, and not The Entheos Project's own statement.*
 
-- **theentheosproject** is the name on this home's door. That name, and any name, logo or mark that arrives here later,
-  belong to The Entheos Project. No registration is claimed here. These pages are kept for The Entheos Project by a lab; nothing here claims The Entheos Project's
-  endorsement of anything until The Entheos Project says so.
-- There is no logo here yet. The banners and colours these pages wear today come from the lab's templates. They are a
-  coat of paint, not a brand, and every one may be replaced.
+- **The Entheos Project, By God's Design, BGD and the Vector Equilibrium mark** are David Wade Pope's, whose own site is
+  <https://theentheosproject.com/>. They are outside every licence here. No registration is claimed or implied.
+- **The mark has a meaning on his site:** "An organization that connects to the work would carry it under the standard."
+  ([his page](https://theentheosproject.com/questions), read 2026-12-22.) Where it appears here, it means only that this home points
+  to his work. It is not a connection, an endorsement or a membership.
+- The harbor colour and the other banners are the lab's paint, not his brand, and every one may be replaced.
 - Product and company names that appear in these pages (GitHub, Linear and the AI helpers that are named) belong to
   their respective owners, shown only to say what was used.
-- Where a logo or pictures would live, and who may use them, is
-  [`brand-assets`](https://github.com/theentheosproject/brand-assets).
+- The mark's files, and where each came from: [`brand-assets`](https://github.com/theentheosproject/brand-assets).

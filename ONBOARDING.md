@@ -7,10 +7,10 @@ and the first ten minutes, in plain words. Five minutes, and it asks you for not
 
 ## Who is who
 
-- **The Entheos Project.** This home is kept for The Entheos Project, with an owner's seat. What is said here in The Entheos Project's name is The Entheos Project's alone
-  to decide, and nothing has been said yet.
-- **Christopher W** (`@drasticstatic`), with his helpers **Alfred** (Claude Code) and **Littlebird**, set this home up
-  as a gift and keeps these pages. He is the second owner: a spare key, so the place never depends on one person, and
+- **The Entheos Project.** The work of David Wade Pope, whose own site is <https://theentheosproject.com/>. This home is
+  kept for him, with an owner's seat. What is said in the project's name is his alone to decide. Nothing here speaks for it.
+- **Christopher W** (`@drasticstatic`), with his helpers **Alfred** (Claude Code) and **Littlebird**, is the friend who
+  set this home up and keeps these pages. He is the second owner: a spare key, so the place never depends on one person, and
   he is the one to message about any of it.
 
 ## The invitation arrives by email
@@ -43,10 +43,11 @@ An invitation lapses after a week. A lapsed one is simply sent again: one messag
 | Public (anyone) | Private (owners, and the readers they name) |
 |---|---|
 | this `.github` repository: the profile, the decks ([welcome](decks/welcome.marp.pdf), [opening your gift](decks/opening-your-gift.marp.pdf)) | `reading-room`: everything written for this home |
-| `theentheosproject.github.io`: the address kept for a website | `proposals`: ideas offered, never asked |
-| `brand-assets`: a shelf for a logo and pictures, and who may use them | `ops-standard-operating-procedures`: every procedure |
+| `theentheosproject.github.io`: one quiet page with a door to his own site | `proposals`: ideas offered, never asked |
+| `brand-assets`: a shelf for his mark, where it came from, and who may use it | `ops-standard-operating-procedures`: every procedure |
 | `reading-room-public`: the [visitors' front page](https://theentheosproject.github.io/reading-room-public/) | `legal`: a place for paperwork, for the owner and counsel only |
-| `ops-standard-operating-procedures-public`: the procedures listed for visitors | |
+| `ops-standard-operating-procedures-public`: the procedures listed for visitors | `changelog-astro`: where the record of this home is written |
+| `changelog-astro-public`: that record, as pages | `.github-private`: the page members see |
 
 The organisation's base permission is **none**: a private repository is read only by owners and the teams given it.
 Names of repositories may be public; their contents are not.
@@ -89,7 +90,8 @@ Co-Authored-By: Alfred · ClaudeCodeCLI · Anthropic [<model>]
 
 - Changes arrive by pull request into `main`; a person merges with a merge commit (never a squash, never a helper).
 - Commit subjects start with one gitmoji ([GITMOJI.md](https://github.com/drasticstatic/my-template/blob/main/GITMOJI.md)); `sh scripts/install-hooks.sh` once per clone.
-- **Never publish what isn't ours to share:** nothing about The Entheos Project's life, work, beliefs or plans; nobody's private
+- **Never publish what isn't ours to share:** nothing about David Wade Pope beyond his own
+  published pages, each fact with its page and the day it was read; nobody's private
   messages; nobody's personal, family, health, legal or money matters.
 - **No secrets, ever.** Never paste a password or a key into a chat or a file. The secret scan stops one that slips
   through ([The secret scan](https://github.com/drasticstatic/my-template/blob/main/walkthroughs/SECRET-SCAN.md)).
@@ -106,8 +108,7 @@ In any repository of theentheosproject:
 
 1. Read the repository's `README.md` and this organisation's `CONTRIBUTING.md` first, and `AGENTS.md` where there is one.
 2. Work on a branch of your own and open a pull request into `main`. Never merge, never force-push.
-3. This home is empty on purpose. Write nothing about the person it is kept for, and do not guess at what it is for.
-   When unsure, ask your person before writing anything.
+3. Read "This home's own rules for words" in `AGENTS.md` before writing a line. When unsure, ask your person first.
 4. Never paste, commit or ask for secrets. If the secret scan stops a commit, name the file and the line, never the
    value, and never use `--no-verify`.
 5. Credit your work with the line for your tool and model.

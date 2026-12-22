@@ -1,7 +1,7 @@
 <!-- readme-standard: 2026-11-02 -->
 <div align="center">
 
-<img src="assets/banner.svg" width="100%" alt="The .github repository of theentheosproject: an arch of stones lights from both sides until its keystone is reached, a front door kept ready.">
+<img src="assets/banner.svg" width="100%" alt="The .github repository of theentheosproject: an arch of stones lights from both sides until its keystone is reached.">
 
 # theentheosproject: .github
 
@@ -9,7 +9,7 @@
 
 ![Holds](https://img.shields.io/badge/Holds-profile_·_decks_·_defaults-0f6b96?style=flat-square)
 [![Licence](https://img.shields.io/badge/Licence-MIT_·_CC_BY--SA-0b2a3a?style=flat-square)](./LICENSE)
-![Set up](https://img.shields.io/badge/Set_up-2026--11--23-0c4f70?style=flat-square)
+![Set up](https://img.shields.io/badge/Set_up-2026--12--22-0c4f70?style=flat-square)
 ![For](https://img.shields.io/badge/For-Everyone_who_arrives-64748b?style=flat-square)
 
 <img src="assets/icons/map-pin.svg" width="16" height="16" alt=""> **You are here:** theentheosproject › `.github` · public · `main` is the working branch
@@ -32,10 +32,9 @@
 | <img src="assets/icons/footprints.svg" width="16" height="16" alt=""> | [`ONBOARDING.md`](ONBOARDING.md) | for anyone who has joined: two-factor sign-in, bringing a helper, how the work is done |
 | <img src="assets/icons/git-pull-request.svg" width="16" height="16" alt=""> | [`CONTRIBUTING.md`](CONTRIBUTING.md) | the default contributing guide for repositories here that have none of their own |
 | <img src="assets/icons/shield-check.svg" width="16" height="16" alt=""> | [`SECURITY.md`](SECURITY.md) | how to report a security problem |
-| <img src="assets/icons/tags.svg" width="16" height="16" alt=""> | [`TRADEMARKS.md`](TRADEMARKS.md), [`LICENSE`](LICENSE), [`LICENSE-CONTENT`](LICENSE-CONTENT) | code is MIT; written content is CC BY-SA 4.0; the name on the door belongs to the person it is kept for |
+| <img src="assets/icons/tags.svg" width="16" height="16" alt=""> | [`TRADEMARKS.md`](TRADEMARKS.md), [`LICENSE`](LICENSE), [`LICENSE-CONTENT`](LICENSE-CONTENT) | code is MIT; written content is CC BY-SA 4.0; his name and mark are his, outside both |
 
-This home holds nothing of The Entheos Project's yet, on purpose. These pages say a place is being kept, and the first step is a
-conversation.
+**Set up by a friend ([drasticstatic](https://github.com/drasticstatic) on GitHub).** Nothing here speaks for The Entheos Project. His own site is <https://theentheosproject.com/>, and these pages lead there.
 
 ## <img src="assets/icons/git-pull-request.svg" width="24" height="24" alt=""> Suggest a change
 

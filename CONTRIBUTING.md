@@ -6,10 +6,12 @@ This is the default contributing guide for every repository under `theentheospro
 
 ## Before you contribute
 
-This home is kept for a person, and it holds nothing of that person's yet. Please:
+This home was set up by a friend, beside the public work of David Wade Pope. Nothing here speaks for The Entheos Project. Please:
 
-- Never write about The Entheos Project's life, work, beliefs or plans in an issue, pull request or commit, and never guess at what
-  this home is for. Those words arrive by The Entheos Project's own choice, or not at all.
+- Never write about him beyond his own published pages, and name the page. Never retell his faith, his recovery or his
+  family. Never make or repeat a health claim: point to his page.
+- An issue here is public and is not read right away. **In the US, call or text 988** if you are struggling; his page is
+  <https://theentheosproject.com/start>.
 - Never put anyone's personal details, private messages, or family, health, legal or money matters into git here, by
   rule.
 - Never put a password, a sign-in code or a key anywhere. Nobody here will ask for one.
