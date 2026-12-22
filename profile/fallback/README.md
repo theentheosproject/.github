@@ -1,0 +1,58 @@
+<!-- top: the constellation, with nothing of his in it -->
+<p align="center">
+  <a href="https://theentheosproject.com/"><img alt="The constellation of this home on GitHub: twelve small stars, one for each repository, each joined by a thin line to a lit doorway. A friend's doorway beside his work." src="https://raw.githubusercontent.com/theentheosproject/.github/main/profile/assets/banner-constellation.svg" width="100%"></a>
+</p>
+<p align="center"><sub>Twelve stars, one for each repository here, each with a line to the door. <a href="https://theentheosproject.github.io/replay/">Play it again</a> · it also plays again by itself every three minutes</sub></p>
+
+<p align="center">
+  <a href="https://theentheosproject.com/"><img alt="His own site: theentheosproject.com" src="https://img.shields.io/badge/his_own_site-theentheosproject.com-0f6b96?style=for-the-badge"></a>
+</p>
+
+<p align="center"><b>Set up by a friend (<a href="https://github.com/drasticstatic">drasticstatic</a> on GitHub). Nothing here speaks for The Entheos Project.</b></p>
+
+> <img src="https://raw.githubusercontent.com/theentheosproject/.github/main/profile/assets/icons/shield-alert.svg" width="16" height="16" alt=""> **In the US, call or text 988.** If you are struggling, or with someone who is, go to his page: <https://theentheosproject.com/start>
+
+## <img src="https://raw.githubusercontent.com/theentheosproject/.github/main/profile/assets/icons/door-open.svg" width="24" height="24" alt=""> A door beside his house
+
+David Wade Pope is the founder of The Entheos Project. His site is the house; this is a doorway beside it. These pages
+hold no copy of his work. They point to it:
+
+| | On his own site | |
+| --- | --- | --- |
+| <img src="https://raw.githubusercontent.com/theentheosproject/.github/main/profile/assets/icons/compass.svg" width="16" height="16" alt=""> | [Where the work stands](https://theentheosproject.com/status) | his own page on what is written, built and being stood up |
+| <img src="https://raw.githubusercontent.com/theentheosproject/.github/main/profile/assets/icons/book-open.svg" width="16" height="16" alt=""> | [The books](https://theentheosproject.com/books) | *By God's Design*, three books, not published yet |
+| <img src="https://raw.githubusercontent.com/theentheosproject/.github/main/profile/assets/icons/user-round.svg" width="16" height="16" alt=""> | [About](https://theentheosproject.com/about) | who he is, on his own page |
+| <img src="https://raw.githubusercontent.com/theentheosproject/.github/main/profile/assets/icons/book-marked.svg" width="16" height="16" alt=""> | [Foundations](https://theentheosproject.com/foundations) | his teachings, on his pages |
+
+<sub>Read on 2026-12-22. Nothing on these pages is medical advice.</sub>
+
+## <img src="https://raw.githubusercontent.com/theentheosproject/.github/main/profile/assets/icons/building-2.svg" width="24" height="24" alt=""> What is here on GitHub
+
+| Repository | What it holds |
+| --- | --- |
+| [theentheosproject.github.io](https://github.com/theentheosproject/theentheosproject.github.io) | [one quiet page](https://theentheosproject.github.io/) with a door to his site, and one that lists his own pages about BGD |
+| [brand-assets](https://github.com/theentheosproject/brand-assets) | a shelf for his mark, with where each picture came from. All rights are his |
+| [reading-room-public](https://github.com/theentheosproject/reading-room-public) | the public front page of a private reading room. Nothing is listed yet |
+| [ops-standard-operating-procedures-public](https://github.com/theentheosproject/ops-standard-operating-procedures-public) | how things are done here, for the pages an owner lists |
+| [changelog-astro-public](https://github.com/theentheosproject/changelog-astro-public) | [the record](https://theentheosproject.github.io/changelog-astro-public/) of what was done to this home, in plain words |
+| [.github](https://github.com/theentheosproject/.github) | this page, a letter, two short decks and the shared defaults |
+
+Private, for the owners: `reading-room`, `ops-standard-operating-procedures`, `proposals`, `legal`, `changelog-astro`,
+`.github-private`. Their names are public; their contents are not.
+
+## <img src="https://raw.githubusercontent.com/theentheosproject/.github/main/profile/assets/icons/users.svg" width="24" height="24" alt=""> Who keeps it
+
+Christopher W ([@drasticstatic](https://github.com/drasticstatic)) set this home up and looks after it, with his helpers
+Alfred ([Claude Code](https://drasticstatic.github.io/anthropas-argus-alfred-public-preview/)) and
+[Littlebird](https://drasticstatic.github.io/littlebird-ambassador-public-preview/) (he is one of Littlebird's ambassadors,
+which is why it is named here). What is said in The Entheos Project's name is said on its own site, by its founder.
+
+- [`OPENING-YOUR-GIFT.md`](https://github.com/theentheosproject/.github/blob/main/OPENING-YOUR-GIFT.md): a letter to the person this home is kept for
+- [`ONBOARDING.md`](https://github.com/theentheosproject/.github/blob/main/ONBOARDING.md): for anyone who joins
+- [`CONTRIBUTING.md`](https://github.com/theentheosproject/.github/blob/main/CONTRIBUTING.md) and [`SECURITY.md`](https://github.com/theentheosproject/.github/blob/main/SECURITY.md)
+
+**Licences:** code is MIT ([`LICENSE`](https://github.com/theentheosproject/.github/blob/main/LICENSE)); words written for this home are CC BY-SA 4.0
+([`LICENSE-CONTENT`](https://github.com/theentheosproject/.github/blob/main/LICENSE-CONTENT)). His name, his mark and every word quoted from him are his,
+outside both ([`TRADEMARKS.md`](https://github.com/theentheosproject/.github/blob/main/TRADEMARKS.md)).
+
+<p align="center"><sub>Icons: Lucide (ISC).</sub></p>

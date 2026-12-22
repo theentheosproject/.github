@@ -36,6 +36,10 @@
 
 **Set up by a friend ([drasticstatic](https://github.com/drasticstatic) on GitHub).** Nothing here speaks for The Entheos Project. His own site is <https://theentheosproject.com/>, and these pages lead there.
 
+**The organisation page has two tops.** [`profile/README.md`](profile/README.md) opens with his mark, turning. [`profile/fallback/README.md`](profile/fallback/README.md)
+is the same page without his mark. To switch, `git mv profile/README.md profile/with-his-mark.md`, then
+`git mv profile/fallback/README.md profile/README.md`.
+
 ## <img src="assets/icons/git-pull-request.svg" width="24" height="24" alt=""> Suggest a change
 
 Noticed something? Open an [issue](../../issues), or for a small fix a pull request against `main`; [`CONTRIBUTING.md`](CONTRIBUTING.md) says how, and asks that nothing about anyone's life goes in one. Christopher and the drasticstatic lab read them, The Entheos Project decides what is said in The Entheos Project's name, and a person with the role merges with a merge commit. Not on GitHub? One message to Christopher is enough.
