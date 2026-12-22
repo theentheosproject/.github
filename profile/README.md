@@ -1,7 +1,8 @@
 <!-- top: the constellation, with nothing of his in it -->
 <p align="center">
-  <a href="https://theentheosproject.com/"><img alt="The Entheos Project on GitHub: twelve small stars, one for each repository, each joined by a thin line to a lit doorway. A friend's doorway beside his work." src="https://raw.githubusercontent.com/theentheosproject/.github/main/profile/assets/banner.svg" width="100%"></a>
+  <a href="https://theentheosproject.com/"><img alt="The constellation of this home on GitHub: twelve small stars, one for each repository, each joined by a thin line to a lit doorway. A friend's doorway beside his work." src="https://raw.githubusercontent.com/theentheosproject/.github/main/profile/assets/banner-constellation.svg" width="100%"></a>
 </p>
+<p align="center"><sub>Twelve stars, one for each repository here, each with a line to the door. <a href="https://theentheosproject.github.io/replay/">Play it again</a> · it also plays again by itself every three minutes</sub></p>
 
 <p align="center">
   <a href="https://theentheosproject.com/"><img alt="His own site: theentheosproject.com" src="https://img.shields.io/badge/his_own_site-theentheosproject.com-0f6b96?style=for-the-badge"></a>

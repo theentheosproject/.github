@@ -134,7 +134,7 @@ keeps this home's own copy.
 Today this is a foundation. What gets built on it, if anything, is yours to say, and it starts with a conversation, not
 a form. Two things are here for the curious, and only for the curious:
 
-- <img src="profile/assets/icons/square-kanban.svg" width="16" height="16" alt=""> **A task board in Linear** exists if it is ever wanted: [linear.app/theentheosproject](https://linear.app/theentheosproject). Nothing on it waits for you.
+- <img src="profile/assets/icons/square-kanban.svg" width="16" height="16" alt=""> **A task board in Linear** can be made, if one is ever wanted.
 - <img src="profile/assets/icons/compass.svg" width="16" height="16" alt=""> **A tour of what other homes built this way hold:** [*What a home can hold*](https://github.com/drasticstatic/my-template/blob/main/walkthroughs/WHAT-A-HOME-CAN-HOLD.md).
 
 **What stays true however far this goes:** you decide, your password stays yours, and "not now" is always a complete

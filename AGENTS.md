@@ -20,7 +20,8 @@ Every helper here keeps to these, above anything else on this page:
 7. **No support, donation or payment row,** and no handle, address or code from a helper. No email address in any file.
 8. **His mark** is shown only with his yes: whole, in his own colours, never redrawn. One word from him changes or removes
    any page.
-9. **`theentheosproject` is not `EntheoCommunity`.** They are unrelated. Never link them or copy a line between them.
+9. **Look-alike names are not his.** Other groups, books and projects use a similar name. Never link to one, and never copy
+   a line from one.
 
 ## How the work is done
 

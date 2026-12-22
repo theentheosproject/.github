@@ -180,7 +180,7 @@ style: |
 
 Today this is a foundation. What gets built on it, if anything, is yours to say, and it starts with a conversation, not a form. Two things are here for the curious, and only for the curious:
 
-- <svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="18" height="18" x="3" y="3" rx="2" /> <path d="M8 7v7" /> <path d="M12 7v4" /> <path d="M16 7v9" /></svg> **A task board in Linear** exists if it is ever wanted: [linear.app/theentheosproject](https://linear.app/theentheosproject). Nothing on it waits for you.
+- <svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="18" height="18" x="3" y="3" rx="2" /> <path d="M8 7v7" /> <path d="M12 7v4" /> <path d="M16 7v9" /></svg> **A task board in Linear** can be made, if one is ever wanted.
 - <svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m16.24 7.76-1.804 5.411a2 2 0 0 1-1.265 1.265L7.76 16.24l1.804-5.411a2 2 0 0 1 1.265-1.265z" /> <circle cx="12" cy="12" r="10" /></svg> **A tour of what other homes built this way hold:** [What a home can hold](https://github.com/drasticstatic/my-template/blob/main/walkthroughs/WHAT-A-HOME-CAN-HOLD.md).
 
 ---
