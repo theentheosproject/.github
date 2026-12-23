@@ -100,7 +100,7 @@ style: |
 | <svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.062 12.348a1 1 0 0 1 0-.696 10.75 10.75 0 0 1 19.876 0 1 1 0 0 1 0 .696 10.75 10.75 0 0 1-19.876 0" /> <circle cx="12" cy="12" r="3" /></svg> | 5 · **reading-room-public** | the front window: only what has been listed for visitors |
 | <svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z" /> <path d="M14 2v4a2 2 0 0 0 2 2h4" /> <path d="m9 15 2 2 4-4" /></svg> | 7 · **ops-standard-operating-procedures-public** | the few procedures that visitors may read |
 
-<span class="small">Twelve folders in all. The other public one, 11 · changelog-astro-public, is the record of what was done here. Links to your pages, a few quoted lines, and your mark if you said yes to it, are the only things of yours. Say the word and any of it comes out.</span>
+<span class="small">Twelve folders in all. The other public one, 11 · changelog-astro-public, is the record of what was done here. Links to your pages, a few quoted lines, and your mark as your own site shows it, are the only things of yours. Say the word and any of it comes out.</span>
 
 ---
 

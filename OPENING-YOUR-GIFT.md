@@ -46,7 +46,7 @@ You don't need to know how to program to own one, or to read what's in it.
 
 A home, set up by Christopher and his helpers, with the name theentheosproject on the door. Inside are twelve folders. Each one
 is a shelf kept ready. The only things of yours in them are links to your pages, a few short
-lines quoted from them, and your mark if you said yes to that. Say the word and any of it comes out.
+lines quoted from them, and your mark, as your own site shows it. Say the word and any of it comes out.
 
 | | What | In plain words |
 |---|---|---|
