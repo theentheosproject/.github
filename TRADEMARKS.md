@@ -2,6 +2,14 @@
 
 *Written for this home by the friend who set it up. Not legal advice, and not The Entheos Project's own statement.*
 
+## In short
+
+- The names, logos and marks here are not free to reuse, even though the code and words are openly licensed.
+- You may use a name to say what something is or where it came from.
+- Do not make it look as if its owner endorses you.
+
+## Whose names these are
+
 - **The Entheos Project, By God's Design, BGD and the Vector Equilibrium mark** are David Wade Pope's, whose own site is
   <https://theentheosproject.com/>. They are outside every licence here. No registration is claimed or implied.
 - **The mark has a meaning on his site:** "An organization that connects to the work would carry it under the standard."
