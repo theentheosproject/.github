@@ -26,7 +26,10 @@ hold no copy of his work. They point to it:
 | <img src="https://raw.githubusercontent.com/theentheosproject/.github/main/profile/assets/icons/user-round.svg" width="16" height="16" alt=""> | [About](https://theentheosproject.com/about) | who he is, on his own page |
 | <img src="https://raw.githubusercontent.com/theentheosproject/.github/main/profile/assets/icons/book-marked.svg" width="16" height="16" alt=""> | [Foundations](https://theentheosproject.com/foundations) | his teachings, on his pages |
 
-<sub>Read on 2026-12-22. Nothing on these pages is medical advice.</sub>
+**His new video:** [Intentions of the Work](https://www.youtube.com/watch?v=osaw_XGLUq8), on his own YouTube channel.
+One word from him and this line comes off.
+
+<sub>Read on 2026-12-22, and the video's page on 2026-12-24. Nothing on these pages is medical advice.</sub>
 
 ## <img src="https://raw.githubusercontent.com/theentheosproject/.github/main/profile/assets/icons/building-2.svg" width="24" height="24" alt=""> What is here on GitHub
 
