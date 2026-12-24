@@ -66,3 +66,5 @@ outside both ([`TRADEMARKS.md`](https://github.com/theentheosproject/.github/blo
   <img alt="The constellation of this home on GitHub: twelve small stars, one for each repository, each joined by a thin line to a lit doorway." src="https://raw.githubusercontent.com/theentheosproject/.github/main/profile/assets/banner-constellation.svg" width="100%">
 </p>
 <p align="center"><sub>Twelve stars, one for each repository here, each with a line to the door. <a href="https://theentheosproject.github.io/replay/">Play it again</a> · it also plays again by itself every three minutes</sub></p>
+
+<p align="center"><sub><a href="https://github.com/theentheosproject/.github/blob/main/DISCLAIMER.md">Disclaimer: offered as it is, in plain words</a></sub></p>
