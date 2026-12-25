@@ -10,6 +10,12 @@
   <a href="https://theentheosproject.com/"><img alt="His own site: theentheosproject.com" src="https://img.shields.io/badge/his_own_site-theentheosproject.com-0f6b96?style=for-the-badge"></a>
 </p>
 
+<p align="center">
+  <a href="https://theentheosproject.github.io/"><img alt="Front page: theentheosproject.github.io" src="https://img.shields.io/badge/front_page-theentheosproject.github.io-0f6b96?style=flat-square"></a>
+  <a href="https://theentheosproject.github.io/changelog-astro-public/"><img alt="The Entheos Project AstroLog: changelog and library" src="https://img.shields.io/badge/AstroLog-changelog_%26_library-0c4f70?style=flat-square"></a>
+  <a href="https://theentheosproject.github.io/reading-room-public/"><img alt="Reading room, for visitors" src="https://img.shields.io/badge/reading_room-for_visitors-0b2a3a?style=flat-square"></a>
+</p>
+
 <p align="center"><b>Set up by a friend, Christopher (<a href="https://github.com/drasticstatic">drasticstatic</a> on GitHub). Nothing here speaks for The Entheos Project.</b></p>
 
 > <img src="https://raw.githubusercontent.com/theentheosproject/.github/main/profile/assets/icons/shield-alert.svg" width="16" height="16" alt=""> **In the US, call or text 988.** If you are struggling, or with someone who is, go to his page: <https://theentheosproject.com/start>
